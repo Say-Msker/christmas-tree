@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#050711">
-  <meta name="description" content="星环映画 · 2027：马到成功！把「最美的相逢」写进冰蓝紫金的星海，放上你们的合照，换一首喜欢的歌。离线可放的 Three.js 粒子星环与 35mm 环幕胶片。">
+  <meta name="description" content="星环映画 · 2027：新的一年，愿我们仍在江湖相逢，岁岁相伴，万事皆安。把「最美的相逢」写进冰蓝紫金的星海，放上你们的合照，换一首喜欢的歌。">
   <title>星环映画 · 2027 · 最美的相逢</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23081025'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23a9e2ff' stroke-width='3.5'/%3E%3Cellipse cx='32' cy='32' rx='29' ry='9' fill='none' stroke='%23ffd699' stroke-width='2.6' transform='rotate(-24 32 32)'/%3E%3Cpath d='M32 9 L36 28 L55 32 L36 36 L32 55 L28 36 L9 32 L28 28 Z' fill='%23ffbfe5'/%3E%3Ccircle cx='32' cy='32' r='3.4' fill='%23fff3cf'/%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="星环映画 · 2027 · 最美的相逢">
-  <meta property="og:description" content="马到成功，2027。愿你所求皆所愿，所行皆坦途。点开这份会发光的祝福：冰蓝紫金书法、星空烟花与你的合照胶片。">
+  <meta property="og:description" content="新的一年，愿我们仍在江湖相逢，岁岁相伴，万事皆安。点开这份会发光的祝福：冰蓝紫金书法、星空烟花与你的合照胶片。">
   <meta property="og:url" content="https://say-msker.github.io/christmas-tree/2027/">
   <meta property="og:image" content="https://say-msker.github.io/christmas-tree/2027/cover.jpg">
   <meta property="og:image:width" content="1200">
@@ -484,22 +484,25 @@
       box-shadow: 0 0 22px rgba(155, 188, 255, .38);
     }
 
-    /* 左边大字与祝福 */
-    .hero-copy { top: clamp(142px, 19vh, 194px); width: min(328px, 27vw); z-index: 8; }
-    .eyebrow { color: rgba(169, 228, 255, .82); letter-spacing: .24em; }
-    .eyebrow .dot { background: linear-gradient(135deg, #c6f7ff, #bda6ff 55%, #ffdca3); box-shadow: 0 0 14px rgba(146, 214, 255, .95); }
-    .hero-copy h1 { font-size: clamp(34px, 3.55vw, 58px); line-height: 1.26; letter-spacing: .065em; color: #fff3de; text-shadow: 0 0 28px rgba(133, 188, 255, .2), 0 2px 28px rgba(3, 6, 16, .9); }
-    .hero-copy h1 .hero-comma { color: #a9e7ff; margin-left: -.06em; text-shadow: 0 0 20px rgba(126, 211, 255, .45); }
-    .hero-copy h1 em {
-      margin-top: .08em; font-size: 1.22em; letter-spacing: .06em; font-weight: 500;
-      background: linear-gradient(102deg, #b9f2ff 0%, #e1faff 21%, #fff1c8 48%, #ffca7d 79%, #ffdda0 100%);
+    /* 左边三行新年祝福：宋体大字，金色起笔、冰蓝相守、暖金收尾。 */
+    .hero-copy { top: clamp(188px, 22.8vh, 216px); width: min(360px, 29vw); z-index: 8; }
+    .hero-copy h1 { margin: 0; font-family: var(--serif); font-weight: 500; color: #fff3de; }
+    .hero-line { display: block; width: max-content; max-width: 100%; white-space: nowrap; }
+    .hero-line-one {
+      font-size: clamp(42px, 3.55vw, 58px); font-weight: 600; line-height: 1.16; letter-spacing: .095em;
+      background: linear-gradient(104deg, #fff8df 0%, #ffe3af 42%, #f0c382 75%, #d9a86d 100%);
       -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 18px rgba(138, 205, 255, .29)) drop-shadow(0 0 28px rgba(255, 192, 120, .14));
+      filter: drop-shadow(0 2px 0 rgba(15, 23, 58, .72)) drop-shadow(0 8px 22px rgba(3, 7, 22, .86));
     }
-    .subcopy {
-      margin-top: 21px; color: rgba(233, 230, 240, .79); line-height: 1.95; letter-spacing: .12em;
-      border-left-color: rgba(164, 211, 255, .58); text-shadow: 0 2px 18px rgba(3, 6, 16, .9);
+    .hero-line-two {
+      margin-top: 17px; font-size: clamp(21px, 2.25vw, 33px); font-weight: 500; line-height: 1.5; letter-spacing: .035em;
+      color: #e8f7ff; text-shadow: 0 1px 0 rgba(14, 28, 65, .72), 0 5px 18px rgba(2, 6, 20, .96), 0 0 20px rgba(95, 189, 255, .16);
     }
+    .hero-line-three {
+      margin-top: 1px; font-size: clamp(21px, 2.25vw, 33px); font-weight: 500; line-height: 1.5; letter-spacing: .055em;
+      color: #ffe0ac; text-shadow: 0 1px 0 rgba(57, 31, 13, .62), 0 5px 18px rgba(2, 6, 20, .96), 0 0 20px rgba(255, 190, 115, .15);
+    }
+    .hero-copy .hero-seal { margin-top: 24px; }
     .hero-seal { border-color: rgba(255, 141, 180, .76); color: #ffb3c9; box-shadow: inset 0 0 0 2px rgba(10, 10, 30, .76), inset 0 0 0 3px rgba(255, 148, 186, .25), 0 0 16px rgba(255, 124, 174, .13); }
 
     /* 悬浮书法与星空主视觉 */
@@ -518,18 +521,16 @@
     .art-piece { position: absolute; left: 51.6%; top: 40.4%; width: min(92vw, 900px); transform: translate(-50%, -50%); text-align: center; }
     .art-title {
       position: relative; z-index: 1; display: block; margin: 0; white-space: nowrap;
-      font-family: var(--brush); font-weight: 400; font-size: clamp(76px, 9.4vw, 146px); line-height: 1.05;
-      letter-spacing: -.045em; padding: 0 .045em .06em .045em;
+      font-family: var(--brush); font-weight: 700; font-size: clamp(76px, 9.1vw, 140px); line-height: 1.05;
+      letter-spacing: -.035em; padding: 0 .045em .06em .045em;
       color: transparent;
-      background-image: linear-gradient(100deg, #ffffff 0%, #c4f4ff 13%, #82dcff 26%, #77c8ff 36%, #9fb6ff 48%, #c9a2ff 58%, #e8bdff 66%, #ffe0e0 78%, #ffd396 87%, #fff0c4 100%);
-      background-size: 190% 100%; background-position: 0% 50%;
+      background-image: linear-gradient(98deg, #f5fcff 0%, #c0f0ff 10%, #72d5ff 23%, #35b3ff 36%, #498dff 48%, #786fff 58%, #ab7df0 68%, #eba36e 81%, #ffd58a 90%, #fff0c0 100%);
+      background-size: 100% 100%; background-position: 50% 50%;
       -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-      -webkit-text-stroke: .6px rgba(250, 252, 255, .24);
-      filter: drop-shadow(0 2px 0 rgba(24, 28, 78, .42)) drop-shadow(0 0 12px rgba(160, 228, 255, .72)) drop-shadow(0 0 30px rgba(152, 133, 255, .68)) drop-shadow(0 0 48px rgba(255, 160, 221, .24));
-      animation: titleFlow 7.5s ease-in-out infinite alternate;
-      transform: rotate(-2.1deg);
+      -webkit-text-stroke: 1px rgba(232, 248, 255, .48);
+      filter: drop-shadow(0 2px 0 rgba(17, 30, 89, .9)) drop-shadow(0 6px 13px rgba(3, 8, 32, .92)) drop-shadow(0 0 12px rgba(101, 190, 255, .3));
+      animation: none; transform: none;
     }
-    @keyframes titleFlow { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
     .art-name-row { display: flex; align-items: center; justify-content: center; gap: 13px; margin: 11px 0 0; min-height: 50px; color: #ffc4e4; text-shadow: 0 0 15px rgba(255, 124, 194, .55); }
     .art-wing { font-family: var(--serif); font-size: 14px; letter-spacing: .08em; color: rgba(255, 212, 236, .68); text-shadow: 0 0 13px rgba(255, 140, 207, .72); animation: wingBlink 3.6s ease-in-out infinite alternate; }
     .art-wing:last-child { animation-delay: -1.8s; }
@@ -633,7 +634,7 @@
 
     @media (max-width: 780px) {
       .art-piece { left: 50%; top: 40.1%; width: calc(100vw - 26px); max-width: 460px; }
-      .art-title { font-size: clamp(56px, 18vw, 82px); letter-spacing: -.055em; }
+      .art-title { font-size: clamp(56px, 18vw, 82px); letter-spacing: -.045em; }
       .art-quote-left { left: 15px; top: 128px; width: clamp(150px, 42vw, 190px); transform: rotate(-4.2deg); }
       .art-quote-right { right: 14px; top: 177px; width: clamp(136px, 38vw, 176px); transform: rotate(2.8deg); }
       .art-name-row { gap: 9px; margin-top: 8px; min-height: 38px; }
@@ -656,9 +657,9 @@
       .art-piece { top: 40.7%; } .art-title { font-size: 56px; }
     }
     @media (max-height: 730px) and (min-width: 781px) {
-      .hero-copy { top: 116px; }
+    .hero-copy { top: 184px; }
       .art-piece { top: 39%; width: min(92vw, 800px); }
-      .art-title { font-size: clamp(70px, 8.4vw, 124px); }
+    .art-title { font-size: clamp(70px, 8.1vw, 120px); }
       .art-quote-left { top: 10%; } .art-quote-right { top: 9.5%; }
       .studio-panel { top: 88px; max-height: calc(100vh - 108px); }
     }
@@ -721,11 +722,13 @@
       </div>
     </header>
 
-    <section class="hero-copy" aria-label="开映语">
-      <p class="eyebrow"><span class="dot"></span>岁序更新 · 万事胜意</p>
-      <h1>马到成功<span class="hero-comma">，</span><br><em>2027</em></h1>
-      <p class="subcopy">愿你所求皆所愿，<br>所行皆坦途。</p>
-      <div class="hero-seal" aria-hidden="true"><span>新岁长安</span></div>
+    <section class="hero-copy" aria-label="新年祝福">
+      <h1>
+        <span class="hero-line hero-line-one">新的一年</span>
+        <span class="hero-line hero-line-two">愿我们仍在江湖相逢</span>
+        <span class="hero-line hero-line-three">岁岁相伴，万事皆安</span>
+      </h1>
+      <div class="hero-seal" aria-hidden="true"><span>岁岁长安</span></div>
     </section>
 
     <section class="art-layer" id="artLayer" aria-label="星环题字：最美的相逢">
